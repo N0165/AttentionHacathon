@@ -22,7 +22,7 @@ One mentorship session → a week's worth of TikTok/Reels-ready content.
 
 ## 🎬 Demo Video
 
-> 📹 **[Watch Demo on Google Drive](YOUR_DEMO_VIDEO_LINK_HERE)**
+> 📹 **[Watch Demo](C:\Users\nishu\OneDrive\Desktop\HACKATHON\attentionx\attentionx\Screen Recording 2026-04-18 204333.mp4)**
 
 ---
 
