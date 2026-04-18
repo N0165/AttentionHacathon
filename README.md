@@ -23,8 +23,6 @@ One mentorship session → a week's worth of TikTok/Reels-ready content.
 ## 🎬 Demo Video
 
 > 📹 **[Watch Demo on Google Drive](YOUR_DEMO_VIDEO_LINK_HERE)**
->
-> *(Replace this link before submission)*
 
 ---
 
@@ -95,7 +93,7 @@ One mentorship session → a week's worth of TikTok/Reels-ready content.
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/attentionx.git
+git clone https://github.com/N0165/AttentionHacathon.git
 cd attentionx
 
 # Create virtual environment
@@ -296,15 +294,7 @@ Edit `.env` to configure:
 
 ## 🤝 Contributing
 
-Pull requests welcome! Please open an issue first to discuss changes.
-
----
-
-## 📄 License
-
-MIT License — see [LICENSE](LICENSE) for details.
-
----
+Pull requests welcome! Please open an issue first to discuss changes
 
 ## 🙏 Acknowledgments
 
